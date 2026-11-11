@@ -1,3 +1,14 @@
+> **CultureReset fork of [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes).** Write HTML. Render video. Built for agents.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/heygen-com/hyperframes).
+>
+> The upstream README follows unchanged.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo/dark.svg">
